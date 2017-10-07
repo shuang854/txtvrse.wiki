@@ -25,7 +25,9 @@ The abstract syntax tree is structured with 5 parts of speech and 3 phrase types
 the structure is formatted recursively, written in backus-naur form:
 
 VP ::= V (NP) (PP) (Adv)
+
 NP ::= (Det) (Adj) N (PP)
+
 PP ::= P (NP)
 
 ## Implementation
