@@ -8,8 +8,8 @@ The abstract syntax tree is structured with 5 parts of speech and 3 phrase types
 
 ### Parts of Speech
 
-- Determiners [Det] (like "the", "a", "some")
-- Adjectives [Adj] (like "green", "big", "old")
+- Determiners [D] (like "the", "a", "some")
+- Adjectives [A] (like "green", "big", "old")
 - Nouns [N] (like "sword", "cat", strings and names)
 - Prepositions [P] (like "with", "to", "at", "in")
 - Verbs [V] (like "go", "say", "take")
@@ -24,11 +24,11 @@ The abstract syntax tree is structured with 5 parts of speech and 3 phrase types
 
 the structure is formatted recursively, written in backus-naur form:
 
-VP ::= V (NP) (PP) (Adv)
-
-NP ::= (Det) (Adj) N (PP)
-
+```
+VP ::= V (NP) (PP)
+NP ::= (D) (A) N (PP)
 PP ::= P (NP)
+```
 
 ## Implementation
 
