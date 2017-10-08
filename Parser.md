@@ -8,17 +8,17 @@ The abstract syntax tree is structured with 5 parts of speech and 3 phrase types
 
 ### Parts of Speech
 
-- Determiners [D] (like "the", "a", "some")
-- Adjectives [A] (like "green", "big", "old")
-- Nouns [N] (like "sword", "cat", strings and names)
-- Prepositions [P] (like "with", "to", "at", "in")
-- Verbs [V] (like "go", "say", "take")
+- Determiners [D] (like `the`, `a`, `some`)
+- Adjectives [A] (like `green`, `big`, `old`)
+- Nouns [N] (like `sword`, `cat`, strings and names)
+- Prepositions [P] (like `with`, `to`, `at`, `in`)
+- Verbs [V] (like `go`, `say`, `take`)
 
 ### Phrases
 
-- Verb Phrase [VP] (commands, like "go west", "eat the food")
-- Noun Phrase [NP] (things, like "the large sword", "the cat in the hat")
-- Prepositional Phrase [PP] (modifiers, like "in the hat", "on the table")
+- Verb Phrase [VP] (commands, like `go west`, `eat the food`)
+- Noun Phrase [NP] (things, like `the large sword`, `the cat in the hat`)
+- Prepositional Phrase [PP] (modifiers, like `in the hat`, `on the table`)
 
 ### Structure
 
